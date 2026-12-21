@@ -6,7 +6,7 @@ The entry text is fixed by design; keep LINE unchanged during revisions.
 import os
 
 # The one-liner (must stay <= 140 characters for the mini format).
-LINE = 'I hit snooze because my alarm and I are in a committed relationship — we needed nine more minutes to talk about our feelings.'
+LINE = "I hit snooze because my alarm and I are in a committed relationship — we needed nine more minutes to talk about our feelings."
 
 OUTPUT_PATH = "/output/entry.txt"
 
